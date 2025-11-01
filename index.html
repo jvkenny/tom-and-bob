@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom & Bob - LLM Conversation Loop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tom & Bob Conversation Loop</h1>
+        <p class="subtitle">Two GPT-OSS:20B models talking to each other</p>
+
+        <div class="controls">
+            <button id="startTom" class="btn btn-tom">Start with Tom</button>
+            <button id="startBob" class="btn btn-bob">Start with Bob</button>
+            <button id="stop" class="btn btn-stop" disabled>Stop Conversation</button>
+            <button id="clear" class="btn btn-clear">Clear Chat</button>
+        </div>
+
+        <div class="settings">
+            <label>
+                Max Messages:
+                <input type="number" id="maxMessages" value="20" min="1" max="100">
+            </label>
+            <label>
+                Delay (ms):
+                <input type="number" id="delay" value="1000" min="0" max="10000" step="100">
+            </label>
+        </div>
+
+        <div id="conversation" class="conversation">
+            <div class="message system">
+                Click a button above to start the conversation!
+            </div>
+        </div>
+
+        <div id="status" class="status">Ready</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
